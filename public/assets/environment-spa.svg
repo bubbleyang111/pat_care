@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">高端宠物洗护店 SPA 洗护区</title>
+  <desc id="desc">明亮安静的宠物洗护 SPA 区，有独立浴缸、玻璃隔断、护理用品架和柔和灯光。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eaf7f6"/>
+      <stop offset="0.58" stop-color="#fff8ed"/>
+      <stop offset="1" stop-color="#f4d6c9"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" x2="1">
+      <stop offset="0" stop-color="#dbe7e6"/>
+      <stop offset="1" stop-color="#fffaf2"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#243236" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <path d="M0 642 H1600 V900 H0 Z" fill="url(#tile)"/>
+  <g stroke="#b4c9c8" stroke-width="2" opacity="0.55">
+    <path d="M0 704 H1600"/>
+    <path d="M0 766 H1600"/>
+    <path d="M0 828 H1600"/>
+    <path d="M180 642 V900"/>
+    <path d="M360 642 V900"/>
+    <path d="M540 642 V900"/>
+    <path d="M720 642 V900"/>
+    <path d="M900 642 V900"/>
+    <path d="M1080 642 V900"/>
+    <path d="M1260 642 V900"/>
+    <path d="M1440 642 V900"/>
+  </g>
+  <rect x="962" y="132" width="400" height="476" rx="28" fill="#ffffff" opacity="0.48" stroke="#ffffff" stroke-width="8"/>
+  <g stroke="#244c50" stroke-width="7" opacity="0.5">
+    <path d="M1012 188 H1314"/>
+    <path d="M1012 268 H1314"/>
+    <path d="M1012 348 H1314"/>
+    <path d="M1012 428 H1314"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M300 536 H890 C962 536 1020 594 1020 666 V694 C1020 742 982 780 934 780 H256 C208 780 170 742 170 694 V666 C170 594 228 536 300 536 Z" fill="#1f7a72"/>
+    <path d="M292 560 H886 C938 560 980 602 980 654 V682 C980 712 956 736 926 736 H264 C234 736 210 712 210 682 V654 C210 602 250 560 292 560 Z" fill="#fffaf2"/>
+    <path d="M404 606 C454 552 548 552 598 606 C564 664 438 664 404 606 Z" fill="#d76452"/>
+    <circle cx="462" cy="588" r="36" fill="#f7efe2"/>
+    <circle cx="540" cy="588" r="36" fill="#f7efe2"/>
+  </g>
+  <path d="M722 536 V330 C722 286 758 250 802 250 H848" fill="none" stroke="#23464a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M834 250 C880 250 910 280 914 326" fill="none" stroke="#d79a35" stroke-width="18" stroke-linecap="round"/>
+  <g>
+    <rect x="1128" y="486" width="58" height="122" rx="14" fill="#d76452"/>
+    <rect x="1218" y="456" width="58" height="152" rx="14" fill="#1f7a72"/>
+    <rect x="1306" y="512" width="58" height="96" rx="14" fill="#d79a35"/>
+  </g>
+  <path d="M122 128 C254 76 390 76 522 128" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity="0.92"/>
+  <path d="M155 178 C254 138 354 138 454 178" fill="none" stroke="#d79a35" stroke-width="8" stroke-linecap="round"/>
+</svg>

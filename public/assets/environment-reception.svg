@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">高端宠物洗护店接待区</title>
+  <desc id="desc">带有木质前台、弧形灯带、中式格栅和宠物等候座的店内接待区域。</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7efe2"/>
+      <stop offset="0.55" stop-color="#d7eced"/>
+      <stop offset="1" stop-color="#f5d9cb"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" x2="1">
+      <stop offset="0" stop-color="#d7b98b"/>
+      <stop offset="1" stop-color="#9f7650"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#233235" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <path d="M0 635 C310 585 474 640 760 610 C1040 580 1240 548 1600 610 L1600 900 L0 900 Z" fill="url(#floor)"/>
+  <path d="M88 122 H1512" stroke="#fff8ee" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  <path d="M164 180 C278 112 394 112 508 180" fill="none" stroke="#1f7a72" stroke-width="12" stroke-linecap="round"/>
+  <path d="M1100 92 H1370 V528 H1100 Z" fill="#f8f0e6" opacity="0.72"/>
+  <g stroke="#2b4548" stroke-width="8" opacity="0.55">
+    <path d="M1136 120 V500"/>
+    <path d="M1192 120 V500"/>
+    <path d="M1248 120 V500"/>
+    <path d="M1304 120 V500"/>
+    <path d="M1360 120 V500"/>
+  </g>
+  <g filter="url(#soft)">
+    <path d="M378 478 H1014 Q1070 478 1090 532 L1172 750 H268 L330 532 Q346 478 378 478 Z" fill="#23464a"/>
+    <path d="M422 524 H1018 L1084 708 H338 Z" fill="#f8f0e6"/>
+    <path d="M478 548 H674 V612 H478 Z" rx="18" fill="#1f7a72"/>
+    <text x="576" y="590" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">爪爪日光</text>
+  </g>
+  <g>
+    <circle cx="258" cy="666" r="76" fill="#cfe8ef"/>
+    <circle cx="258" cy="666" r="42" fill="#fffaf2"/>
+    <path d="M228 662 C246 640 274 640 292 662 C280 694 240 694 228 662 Z" fill="#d76452"/>
+    <rect x="1190" y="590" width="222" height="116" rx="26" fill="#d76452"/>
+    <circle cx="1238" cy="566" r="34" fill="#fffaf2"/>
+    <circle cx="1364" cy="566" r="34" fill="#fffaf2"/>
+    <rect x="1236" y="704" width="28" height="74" rx="12" fill="#6d4b34"/>
+    <rect x="1340" y="704" width="28" height="74" rx="12" fill="#6d4b34"/>
+  </g>
+  <g opacity="0.9">
+    <circle cx="142" cy="258" r="16" fill="#d79a35"/>
+    <circle cx="182" cy="310" r="10" fill="#d76452"/>
+    <circle cx="1332" cy="656" r="16" fill="#1f7a72"/>
+  </g>
+</svg>
